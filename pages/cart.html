@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - Bonecos de Anime</title>
+    <meta name="description" content="Seu carrinho de compras. Revise os itens e finalize a compra.">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">AnimeDolls</div>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="catalog.html">Catálogo</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="cart.html">Carrinho</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="cart">
+        <h1>Seu Carrinho</h1>
+        <div id="cart-items">
+            <!-- Itens do carrinho serão carregados via JS -->
+        </div>
+        <div class="cart-total">
+            <p>Total: R$ <span id="total-price">0.00</span></p>
+            <a href="checkout.html" class="btn-primary">Finalizar Compra</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> AnimeDolls. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
